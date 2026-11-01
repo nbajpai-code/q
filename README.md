@@ -294,6 +294,18 @@ Cross-platform library for differentiable programming of quantum computers, quan
 ---
 
 ## Academic Research
+### 🆕 Latest arXiv Research (2026-11-01)
+- **[Comparison of entangling strategies for unitary synthesis](http://arxiv.org/abs/2610.40642v1)** (2026-10-29)
+  > *Trapped-ion quantum computers are promising as a platform for realizing quantum computational advantage. They promise long coherence times, near all-to-all connectivity, and potential multiqubit gates...*
+- **[Optimal Diamond Distance Estimation for Unitary Channels](http://arxiv.org/abs/2610.40623v1)** (2026-10-29)
+  > *The diamond distance between two quantum channels determines the optimal probability of distinguishing them from a single use. We give a quantum algorithm that estimates the diamond distance between t...*
+- **[Toric codes all the way down: decoupling translation-invariant topological CSS codes in higher dimensions](http://arxiv.org/abs/2610.40592v1)** (2026-10-29)
+  > *Topological Calderbank-Shor-Steane (CSS) codes in more than two spatial dimensions offer features useful for fault-tolerant quantum computation, such as transversal non-Clifford gates and single-shot ...*
+- **[What Can Be Computed with Indefinite Causal Structure?](http://arxiv.org/abs/2610.40573v1)** (2026-10-29)
+  > *Can quantum computation become more powerful when operations do not need to follow a definite causal order? We study this question in the process matrix formalism of Oreshkov et al. (Nature Communicat...*
+- **[Grow, Compress, and Perturb: A Hybrid Quantum-Classical Pathway to Scalable Quantum Chemistry on Quantum Computers](http://arxiv.org/abs/2610.40561v1)** (2026-10-29)
+  > *While Variational Quantum Eigensolver (VQE) variants are among leading candidates for electronic structure calculations on quantum computers, gradient-based operator selection limits their scalability...*
+
 ### 🆕 Latest arXiv Research (2026-10-01)
 - **[Efficient Calculation of Equilibrium Correlation Functions](http://arxiv.org/abs/2609.40349v1)** (2026-09-30)
   > *A majority of measurable dynamic quantities of a physical system is described as an equilibrium correlation function of the form $G_{AB}(t-t') = \left<A(t)B(t')\right>$, where $t'$ represents the impa...*
