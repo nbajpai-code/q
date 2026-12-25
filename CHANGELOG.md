@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.1.0] - 2026-12-25
+
+### Added
+- **Noisy Qubit Depolarizing & T1/T2 Decoherence Simulator (`quantum_sim/noise.py`, #8, #11):** Models single-qubit depolarizing channel fidelity decay, T1/T2 thermal relaxation, and NISQ circuit viability.
+- **Surface-Code Logical Error-Rate & Physical Qubit Overhead Estimator (`quantum_sim/surface_code.py`, #9, #12):** Computes required odd code distance `d`, achieved logical error rate, and `2*d^2` physical qubits per logical qubit.
+
 ## [1.0.0] - 2026-12-25
 
 ### Added
