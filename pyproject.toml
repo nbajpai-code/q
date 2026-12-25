@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-sim-pqc"
+version = "1.0.0"
+description = "Pure-Python Quantum Statevector Simulator and NIST PQC Migration Readiness Auditor"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+quantum-cli = "quantum_sim.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quantum_sim*"]
