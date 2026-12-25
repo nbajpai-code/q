@@ -17,6 +17,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Install lint, security, and test tools
+        run: python -m pip install --upgrade pip pytest ruff bandit
+      - name: Lint and security scan
+        run: |
+          ruff check quantum_sim tests --select E9,F63,F7,F82
+          bandit -r quantum_sim -ll -q
+      - name: Run unit tests
+        run: PYTHONPATH=. pytest -v
       - name: Validate Python scripts and documentation
         run: |
           python3 - <<'PY'
